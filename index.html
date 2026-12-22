@@ -1,0 +1,1023 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Pablo Cossan | Desenvolvedor de Software</title>
+    <meta
+      name="description"
+      content="Portfólio de Pablo Cossan, desenvolvedor de software em Piracuruca, Piauí. Conheça os projetos SheWay e AquaMind, habilidades e contatos."
+    />
+    <meta name="author" content="Pablo Cossan" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="canonical" href="https://pablo-cossan-portfolio.netlify.app/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta
+      property="og:title"
+      content="Pablo Cossan | Desenvolvedor de Software"
+    />
+    <meta
+      property="og:description"
+      content="Projetos SheWay e AquaMind, habilidades e contatos."
+    />
+    <meta
+      property="og:url"
+      content="https://pablo-cossan-portfolio.netlify.app/"
+    />
+    <meta
+      property="og:image"
+      content="https://pablo-cossan-portfolio.netlify.app/assets/compartilhamento.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- Carregado no <head> de propósito: aplica tema e preferências salvas antes da
+       primeira pintura. O restante do código espera o DOMContentLoaded. -->
+    <script src="script.js"></script>
+    <noscript
+      ><style>
+        .burger,
+        .a11y-btn,
+        .sim,
+        [data-copy] {
+          display: none !important;
+        }
+      </style></noscript
+    >
+  </head>
+  <body>
+    <!-- Ícones reutilizados com <use> -->
+    <svg class="sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </symbol>
+      <symbol id="i-out" viewBox="0 0 24 24">
+        <path d="M7 17 17 7M8 7h9v9" />
+      </symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21Z" />
+        <circle cx="12" cy="9.5" r="2.5" />
+      </symbol>
+      <symbol id="i-open" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="m8 12.5 2.7 2.7L16 9.8" />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="m4 7 8 6 8-6" />
+      </symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <rect x="9" y="9" width="11" height="11" rx="2" />
+        <path
+          d="M15 5.5A1.5 1.5 0 0 0 13.500 4h-8A1.500 1.500 0 0 0 4 5.500v8A1.500 1.500 0 0 0 5.500 15"
+        />
+      </symbol>
+      <symbol id="i-github" viewBox="0 0 24 24">
+        <path
+          d="M9 19c-4.500 1.400-4.500-2.300-6-2.800M15 21v-3.500c0-1 .1-1.400-.5-2 2.800-.3 5.500-1.400 5.500-6A4.700 4.700 0 0 0 18.700 6.200 4.300 4.300 0 0 0 18.600 3s-1.100-.3-3.600 1.300a12.300 12.300 0 0 0-6 0C6.500 2.700 5.400 3 5.400 3a4.300 4.300 0 0 0-.1 3.200A4.700 4.700 0 0 0 4 9.500c0 4.600 2.700 5.700 5.500 6-.6.6-.6 1.200-.5 2V21"
+        />
+      </symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="3" />
+        <path
+          d="M7.500 10.500v6M7.500 7.400v.1M11.500 16.500v-6M11.500 13a2.500 2.500 0 0 1 5 0v3.500"
+        />
+      </symbol>
+      <symbol id="i-access" viewBox="0 0 24 24">
+        <circle cx="12" cy="4.500" r="1.700" />
+        <path
+          d="M4.500 8.500 12 10l7.500-1.500M12 10v4.500M8.500 21l3.500-6.500 3.500 6.500"
+        />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6 6 18" />
+      </symbol>
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <path d="M8 5.500v13l10-6.500Z" />
+      </symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24">
+        <path d="M9 6v12M15 6v12" />
+      </symbol>
+      <symbol id="i-stop" viewBox="0 0 24 24">
+        <rect x="7" y="7" width="10" height="10" rx="1" />
+      </symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24"><path d="M6 12h12" /></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M6 12h12M12 6v12" />
+      </symbol>
+    </svg>
+
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- ============ CABEÇALHO ============ -->
+    <header class="top" id="topo">
+      <a class="logo" href="#inicio" aria-label="Pablo Cossan, voltar ao início"
+        >Pablo<b>Cossan</b></a
+      >
+
+      <p class="count" aria-hidden="true"><span data-count>1</span>/7</p>
+
+      <button
+        class="burger"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        <span class="burger-lines" aria-hidden="true"><i></i><i></i></span>
+        <span class="sr" data-burger-label>Abrir menu</span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Capítulos">
+        <ul class="menu-list">
+          <li><a href="#inicio" data-nav>Início</a></li>
+          <li><a href="#sobre" data-nav>Sobre mim</a></li>
+          <li><a href="#processo" data-nav>Processo</a></li>
+          <li class="has-drop">
+            <button
+              class="drop-btn"
+              type="button"
+              aria-expanded="false"
+              aria-controls="drop-projetos"
+            >
+              Projetos
+              <svg class="ico" aria-hidden="true"><use href="#i-down" /></svg>
+            </button>
+            <ul class="drop" id="drop-projetos">
+              <li>
+                <a href="#sheway" data-nav
+                  ><strong>SheWay</strong
+                  ><span>Plataforma web para a segurança de mulheres</span></a
+                >
+              </li>
+              <li>
+                <a href="#aquamind" data-nav
+                  ><strong>AquaMind</strong
+                  ><span>Monitoramento do nível da água com ESP32</span></a
+                >
+              </li>
+            </ul>
+          </li>
+          <li><a href="#habilidades" data-nav>Habilidades</a></li>
+        </ul>
+        <a class="btn btn-sm" href="#contato" data-nav>Contato</a>
+      </nav>
+
+      <div class="progress" aria-hidden="true"><span></span></div>
+    </header>
+
+    <!-- Indicadores laterais: visíveis em telas grandes -->
+    <nav class="rail" aria-label="Indicador de capítulos">
+      <ol>
+        <li>
+          <a href="#inicio" data-nav><span>01 Início</span></a>
+        </li>
+        <li>
+          <a href="#sobre" data-nav><span>02 Sobre mim</span></a>
+        </li>
+        <li>
+          <a href="#processo" data-nav><span>03 Processo</span></a>
+        </li>
+        <li>
+          <a href="#sheway" data-nav><span>04 SheWay</span></a>
+        </li>
+        <li>
+          <a href="#aquamind" data-nav><span>05 AquaMind</span></a>
+        </li>
+        <li>
+          <a href="#habilidades" data-nav><span>06 Habilidades</span></a>
+        </li>
+        <li>
+          <a href="#contato" data-nav><span>07 Contato</span></a>
+        </li>
+      </ol>
+    </nav>
+
+    <main id="conteudo" tabindex="-1">
+      <!-- ============ 01 INÍCIO ============ -->
+      <section
+        class="chapter ch-inicio"
+        id="inicio"
+        data-title="Início"
+        data-rail="dark"
+        aria-labelledby="t-inicio"
+      >
+        <div class="wrap hero">
+          <div class="hero-text">
+            <h1 class="hero-name" id="t-inicio" tabindex="-1" data-split>
+              Pablo Cossan
+            </h1>
+            <p class="hero-role" data-reveal>Desenvolvedor de Software</p>
+            <ul class="facts" data-reveal>
+              <li>
+                <svg class="ico" aria-hidden="true"><use href="#i-pin" /></svg
+                >Piracuruca, PI, Brasil
+              </li>
+              <li>
+                <svg class="ico" aria-hidden="true"><use href="#i-open" /></svg
+                >Aberto a oportunidades de aprendizado e colaboração
+              </li>
+            </ul>
+            <p class="actions" data-reveal>
+              <a class="btn" href="#sheway"
+                >Conhecer os projetos
+                <svg class="ico" aria-hidden="true"><use href="#i-arrow" /></svg
+              ></a>
+              <a class="link" href="#contato">Entrar em contato</a>
+            </p>
+          </div>
+          <figure class="portrait" data-reveal="image">
+            <!-- Para trocar a fotografia, substitua assets/foto-pablo.jpg -->
+            <div class="clip">
+              <img
+                src="assets/foto-pablo.jpg"
+                width="460"
+                height="460"
+                alt="Pablo Cossan de pé, com moletom azul-marinho e crachá, diante de uma construção histórica de pedra à beira da água"
+                fetchpriority="high"
+                data-parallax="0.06"
+              />
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ 02 SOBRE ============ -->
+      <section
+        class="chapter ch-sobre"
+        id="sobre"
+        data-title="Sobre mim"
+        data-rail="light"
+        aria-labelledby="t-sobre"
+      >
+        <div class="wrap sobre">
+          <h2 id="t-sobre" tabindex="-1" data-split>Sobre mim</h2>
+          <p class="story" data-words>
+            Desde pequeno, sonho em me tornar programador e mudar o mundo por
+            meio da tecnologia.
+          </p>
+
+          <div class="sobre-col">
+            <div data-reveal>
+              <h3>Onde estou</h3>
+              <p>
+                Sou estudante de Análise e Desenvolvimento de Software (ADS) e
+                estou terminando o terceiro ano do curso técnico.
+              </p>
+            </div>
+            <div data-reveal>
+              <h3>Para onde vou</h3>
+              <p>
+                Meu objetivo é me tornar um grande profissional da área e
+                fortalecer a minha imagem.
+              </p>
+            </div>
+            <div data-reveal>
+              <h3>O que me interessa</h3>
+              <p>
+                Desenvolvimento web, Internet das Coisas (IoT) e UI/UX Design.
+              </p>
+            </div>
+          </div>
+
+          <div class="journey" data-reveal>
+            <svg
+              class="journey-art"
+              viewBox="0 0 640 200"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path class="grid-line" d="M0 176h640" />
+              <path
+                class="arc"
+                pathLength="1"
+                d="M60 176C150 20 420 -20 580 92"
+              />
+              <circle class="dot" cx="60" cy="176" r="7" />
+              <circle class="ring" cx="580" cy="92" r="26" />
+              <path
+                class="ring"
+                d="M554 92h52M580 66c-14 14-14 38 0 52M580 66c14 14 14 38 0 52"
+              />
+            </svg>
+            <dl>
+              <div>
+                <dt>Formação</dt>
+                <dd>Técnico em Análise e Desenvolvimento de Software</dd>
+              </div>
+              <div>
+                <dt>Conquista</dt>
+                <dd>
+                  Intercambista por meio do programa Do Piauí para o Mundo
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 03 PROCESSO ============ -->
+      <section
+        class="chapter ch-processo tone-navy"
+        id="processo"
+        data-title="Processo"
+        data-rail="dark"
+        aria-labelledby="t-processo"
+      >
+        <div class="wrap processo">
+          <div class="processo-head">
+            <h2 id="t-processo" tabindex="-1" data-split>Processo</h2>
+            <p data-reveal>
+              Como penso, planejo e desenvolvo uma solução, com exemplos dos
+              dois projetos deste portfólio.
+            </p>
+          </div>
+          <div class="stages" data-stages>
+            <article class="stage is-open" data-reveal>
+              <h3>Pensar</h3>
+              <div class="stage-body">
+                <p class="stage-lead">
+                  Começo entendendo o problema: quem é afetado, como a situação
+                  é resolvida hoje e o que precisa mudar.
+                </p>
+                <dl>
+                  <div>
+                    <dt>No SheWay</dt>
+                    <dd>
+                      Informações sobre pontos de risco precisam chegar às
+                      mulheres com mais facilidade.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>No AquaMind</dt>
+                    <dd>
+                      Conferir a caixa d'água à mão permite desperdício e falta
+                      de água.
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="stage" data-reveal>
+              <h3>Planejar</h3>
+              <div class="stage-body">
+                <p class="stage-lead">
+                  Defino o que a solução precisa fazer, escolho as tecnologias e
+                  divido o trabalho em partes menores.
+                </p>
+                <dl>
+                  <div>
+                    <dt>No SheWay</dt>
+                    <dd>
+                      Um site com HTML, CSS e JavaScript, que abre direto no
+                      navegador.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>No AquaMind</dt>
+                    <dd>
+                      Um sensor ultrassônico mede, a ESP32 processa e o Blynk
+                      mostra.
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="stage" data-reveal>
+              <h3>Desenvolver</h3>
+              <div class="stage-body">
+                <p class="stage-lead">
+                  Construo por partes, testo cada uma e ajusto até o conjunto
+                  funcionar.
+                </p>
+                <dl>
+                  <div>
+                    <dt>No SheWay</dt>
+                    <dd>
+                      Mapa, filtros por categoria e formulário de relatos.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>No AquaMind</dt>
+                    <dd>
+                      Testes separados do LED e do sensor, além do código
+                      completo.
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 04 SHEWAY ============ -->
+      <section
+        class="chapter ch-sheway"
+        id="sheway"
+        data-title="SheWay"
+        data-rail="light"
+        aria-labelledby="t-sheway"
+      >
+        <div class="wrap case" data-case>
+          <div class="case-text">
+            <h2 class="case-title" id="t-sheway" tabindex="-1" data-split>
+              SheWay
+            </h2>
+            <p class="case-lead" data-reveal>
+              Plataforma web voltada à segurança de mulheres, com mapeamento
+              comunitário de pontos de risco.
+            </p>
+
+            <!-- O script transforma estes blocos em abas nas telas grandes.
+             data-media indica qual imagem acompanha cada bloco. -->
+            <div class="tabs" data-tabs="Estudo de caso do SheWay" data-reveal>
+              <section class="panel" data-tab="Ideia" data-media="0">
+                <h3>A ideia</h3>
+                <p>
+                  Reunir em um só lugar informações sobre a cidade e serviços de
+                  apoio, para que mulheres possam consultar e compartilhar o que
+                  sabem sobre os lugares por onde passam.
+                </p>
+              </section>
+              <section class="panel" data-tab="Problema" data-media="0">
+                <h3>O problema</h3>
+                <p>
+                  Iluminação ruim, calçadas sem acesso e paradas em más
+                  condições afetam a segurança de quem circula. Essas
+                  informações costumam ficar dispersas e difíceis de encontrar.
+                </p>
+              </section>
+              <section class="panel" data-tab="Solução" data-media="1">
+                <h3>A solução</h3>
+                <p>
+                  Um mapa com filtros por categoria e um formulário de relatos,
+                  além de acesso rápido aos canais 190 e 180.
+                </p>
+                <p class="note">
+                  É um protótipo: os pontos iniciais são fictícios e os relatos
+                  ficam salvos apenas no navegador de quem os cria.
+                </p>
+              </section>
+              <section class="panel" data-tab="Meu papel" data-media="1">
+                <h3>Meu papel</h3>
+                <p>
+                  Sou o criador do SheWay. Tive a ideia original e fui
+                  responsável pelo desenvolvimento do projeto.
+                </p>
+              </section>
+              <section class="panel" data-tab="Tecnologias" data-media="1">
+                <h3>Tecnologias</h3>
+                <ul class="tags">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+                <p>
+                  O mapa usa a biblioteca Leaflet com dados do OpenStreetMap.
+                </p>
+              </section>
+            </div>
+
+            <p class="actions" data-reveal>
+              <a
+                class="btn"
+                href="https://github.com/Pablocossan/sheway"
+                target="_blank"
+                rel="noopener"
+                >Ver repositório
+                <svg class="ico" aria-hidden="true"><use href="#i-out" /></svg
+                ><span class="sr">do SheWay (abre em nova aba)</span></a
+              >
+              <a
+                class="link"
+                href="https://pablocossan.github.io/sheway/"
+                target="_blank"
+                rel="noopener"
+                >Abrir o site<span class="sr">
+                  do SheWay (abre em nova aba)</span
+                ></a
+              >
+            </p>
+          </div>
+
+          <div class="case-media wide" data-reveal="image">
+            <figure class="shot is-on">
+              <div class="clip">
+                <img
+                  src="assets/projetos/sheway/sheway-inicio.webp"
+                  width="1600"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Página inicial do SheWay, com o título Uma cidade mais segura começa com informação e a ilustração de um mapa"
+                />
+              </div>
+              <figcaption>Página inicial do SheWay</figcaption>
+            </figure>
+            <figure class="shot">
+              <div class="clip">
+                <img
+                  src="assets/projetos/sheway/sheway-mapa.webp"
+                  width="1600"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Mapa do SheWay com quatro marcadores de demonstração em Teresina e uma lista de filtros por categoria"
+                />
+              </div>
+              <figcaption>Mapa com pontos de demonstração e filtros</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 05 AQUAMIND ============ -->
+      <section
+        class="chapter ch-aquamind tone-navy"
+        id="aquamind"
+        data-title="AquaMind"
+        data-rail="dark"
+        aria-labelledby="t-aquamind"
+      >
+        <!-- A água do fundo acompanha o controle "Nível da água" -->
+        <div class="water" aria-hidden="true">
+          <div class="water-body">
+            <svg viewBox="0 0 2400 40" preserveAspectRatio="none">
+              <path
+                d="M0 22C100 4 200 4 300 22S500 40 600 22 800 4 900 22s200 18 300 0 200-18 300 0 200 18 300 0 200-18 300 0 200 18 300 0V41H0Z"
+              />
+            </svg>
+          </div>
+        </div>
+        <div class="wrap case case-aqua" data-case>
+          <div class="case-text">
+            <h2 class="case-title" id="t-aquamind" tabindex="-1" data-split>
+              AquaMind
+            </h2>
+            <p class="case-lead" data-reveal>
+              Projeto coletivo de monitoramento do nível da água em
+              reservatórios, com tecnologia embarcada.
+            </p>
+
+            <div
+              class="tabs"
+              data-tabs="Estudo de caso do AquaMind"
+              data-reveal
+            >
+              <section class="panel" data-tab="Problema" data-media="0">
+                <h3>O problema</h3>
+                <p>
+                  Muitas escolas ainda verificam a caixa d'água manualmente. Sem
+                  acompanhamento, vazamentos e falta de água só são percebidos
+                  quando já causam transtorno.
+                </p>
+              </section>
+              <section class="panel" data-tab="Objetivo" data-media="0">
+                <h3>O objetivo</h3>
+                <p>
+                  Medir o nível do reservatório automaticamente e permitir o
+                  acompanhamento a distância, para ajudar a evitar desperdício e
+                  falta de água.
+                </p>
+              </section>
+              <section class="panel" data-tab="Meu papel" data-media="1">
+                <h3>Meu papel</h3>
+                <p>
+                  Fui um dos participantes da equipe. Fiquei responsável pela
+                  programação e pela montagem dos recursos físicos, incluindo
+                  ESP32, sensores e placas.
+                </p>
+              </section>
+              <section class="panel" data-tab="Programação" data-media="2">
+                <h3>A programação</h3>
+                <p>
+                  O código, feito na Arduino IDE, converte a distância medida em
+                  porcentagem e registra alertas de nível baixo, metade, quase
+                  cheio e possível vazamento.
+                </p>
+              </section>
+              <section class="panel" data-tab="Montagem" data-media="1">
+                <h3>A montagem</h3>
+                <p>
+                  O sensor ultrassônico HC-SR04 foi ligado à ESP32 com jumpers.
+                  No protótipo, ele fica no topo do recipiente, apontado para a
+                  água.
+                </p>
+              </section>
+              <section class="panel" data-tab="Integração" data-media="2">
+                <h3>Hardware e software</h3>
+                <p>
+                  O sensor mede, a ESP32 calcula o nível e envia o resultado por
+                  Wi-Fi ao Blynk, que exibe os dados e as notificações no
+                  celular.
+                </p>
+              </section>
+            </div>
+
+            <ul class="tags" data-reveal aria-label="Tecnologias e componentes">
+              <li>ESP32</li>
+              <li>Arduino</li>
+              <li>Sensor ultrassônico</li>
+              <li>Blynk</li>
+              <li>Eletrônica e integração de hardware</li>
+            </ul>
+            <p class="actions" data-reveal>
+              <a
+                class="btn"
+                href="https://github.com/olivindogabriel7-cpu/aquamind"
+                target="_blank"
+                rel="noopener"
+                >Ver repositório
+                <svg class="ico" aria-hidden="true"><use href="#i-out" /></svg
+                ><span class="sr">do AquaMind (abre em nova aba)</span></a
+              >
+            </p>
+          </div>
+
+          <div class="case-media tall" data-reveal="image">
+            <figure class="shot is-on">
+              <div class="clip">
+                <img
+                  src="assets/projetos/aquamind/aquamind-prototipo.webp"
+                  width="900"
+                  height="1500"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Protótipo do AquaMind: recipiente de vidro com torneira, marcas de 0, 50 e 100 por cento e o sensor preso no topo"
+                />
+              </div>
+              <figcaption>Protótipo com o sensor no topo</figcaption>
+            </figure>
+            <figure class="shot">
+              <div class="clip">
+                <img
+                  src="assets/projetos/aquamind/aquamind-circuito.webp"
+                  width="900"
+                  height="1500"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Placa ESP32 conectada por jumpers coloridos ao sensor ultrassônico HC-SR04"
+                />
+              </div>
+              <figcaption>ESP32 e sensor ultrassônico</figcaption>
+            </figure>
+            <figure class="shot">
+              <div class="clip">
+                <img
+                  src="assets/projetos/aquamind/aquamind-alertas.webp"
+                  width="720"
+                  height="1160"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Notificações do Blynk no celular: caixa em 50%, possível vazamento, nível abaixo de 20% e caixa quase cheia"
+                />
+              </div>
+              <figcaption>Alertas recebidos no Blynk</figcaption>
+            </figure>
+          </div>
+
+          <div class="sim" data-reveal data-noread>
+            <h3>Teste o cálculo</h3>
+            <p class="sim-value">
+              <output for="nivel" data-sim-level>50%</output>
+            </p>
+            <p class="sim-status" data-sim-status aria-live="polite">
+              Nível seguro
+            </p>
+            <label for="nivel">Nível da água</label>
+            <input
+              type="range"
+              id="nivel"
+              min="0"
+              max="100"
+              value="50"
+              step="1"
+            />
+            <p class="sim-dist">
+              Distância até o sensor: <strong data-sim-dist>14,1 cm</strong>
+            </p>
+            <p class="sim-note">
+              Simulação com as medidas de calibração do código do projeto: 21,17
+              cm vazio e 6,94 cm cheio.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 06 HABILIDADES ============ -->
+      <section
+        class="chapter ch-habilidades"
+        id="habilidades"
+        data-title="Habilidades"
+        data-rail="light"
+        aria-labelledby="t-habilidades"
+      >
+        <div class="wrap skills">
+          <div class="skills-head">
+            <h2 id="t-habilidades" tabindex="-1" data-split>Habilidades</h2>
+            <p data-reveal>
+              Os níveis vão de 0 a 5 e representam a minha autoavaliação, não
+              uma avaliação técnica independente.
+            </p>
+            <div class="interests" data-reveal>
+              <h3>Interesses técnicos</h3>
+              <ul>
+                <li>Desenvolvimento web</li>
+                <li>Internet das Coisas (IoT)</li>
+                <li>UI/UX Design</li>
+              </ul>
+            </div>
+          </div>
+          <!-- Para ajustar um nível, altere data-level e o texto "n de 5". -->
+          <ul class="skill-list" aria-label="Autoavaliação por tecnologia">
+            <li data-level="3" data-reveal>
+              <span class="skill-name">HTML</span
+              ><span class="skill-num">3 <small>de 5</small></span>
+            </li>
+            <li data-level="3" data-reveal>
+              <span class="skill-name">CSS</span
+              ><span class="skill-num">3 <small>de 5</small></span>
+            </li>
+            <li data-level="3" data-reveal>
+              <span class="skill-name">JavaScript</span
+              ><span class="skill-num">3 <small>de 5</small></span>
+            </li>
+            <li data-level="3" data-reveal>
+              <span class="skill-name">Git e GitHub</span
+              ><span class="skill-num">3 <small>de 5</small></span>
+            </li>
+            <li data-level="4" data-reveal>
+              <span class="skill-name">Python</span
+              ><span class="skill-num">4 <small>de 5</small></span>
+            </li>
+            <li data-level="0" data-reveal>
+              <span class="skill-name">Java</span
+              ><span class="skill-num">0 <small>de 5</small></span>
+            </li>
+            <li data-level="4" data-reveal>
+              <span class="skill-name">Arduino e ESP32</span
+              ><span class="skill-num">4 <small>de 5</small></span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ 07 CONTATO ============ -->
+      <section
+        class="chapter ch-contato tone-blue"
+        id="contato"
+        data-title="Contato"
+        data-rail="dark"
+        aria-labelledby="t-contato"
+      >
+        <div class="wrap contato">
+          <h2 id="t-contato" tabindex="-1" data-split>Contato</h2>
+          <p class="contato-lead" data-reveal>
+            Aberto a oportunidades de aprendizado e colaboração.
+          </p>
+
+          <div class="mail" data-reveal>
+            <a class="mail-link" href="mailto:pablocossan@gmail.com"
+              >pablocossan@gmail.com</a
+            >
+            <button
+              class="btn btn-ghost"
+              type="button"
+              data-copy="pablocossan@gmail.com"
+            >
+              <svg class="ico" aria-hidden="true"><use href="#i-copy" /></svg
+              ><span data-copy-label aria-live="polite">Copiar e-mail</span>
+            </button>
+          </div>
+
+          <ul class="socials">
+            <li data-reveal>
+              <a href="mailto:pablocossan@gmail.com"
+                ><svg class="ico" aria-hidden="true"><use href="#i-mail" /></svg
+                ><span>Enviar e-mail</span
+                ><svg class="ico go" aria-hidden="true">
+                  <use href="#i-arrow" /></svg
+              ></a>
+            </li>
+            <li data-reveal>
+              <a
+                href="https://github.com/Pablocossan"
+                target="_blank"
+                rel="noopener"
+                ><svg class="ico" aria-hidden="true">
+                  <use href="#i-github" /></svg
+                ><span>GitHub<span class="sr"> (abre em nova aba)</span></span
+                ><svg class="ico go" aria-hidden="true">
+                  <use href="#i-out" /></svg
+              ></a>
+            </li>
+            <li data-reveal>
+              <a
+                href="https://www.linkedin.com/in/pablocossan/"
+                target="_blank"
+                rel="noopener"
+                ><svg class="ico" aria-hidden="true">
+                  <use href="#i-linkedin" /></svg
+                ><span>LinkedIn<span class="sr"> (abre em nova aba)</span></span
+                ><svg class="ico go" aria-hidden="true">
+                  <use href="#i-out" /></svg
+              ></a>
+            </li>
+          </ul>
+
+          <footer class="foot" data-reveal>
+            <p>
+              Pablo Cossan, Desenvolvedor de Software. Piracuruca, PI, Brasil.
+            </p>
+            <a class="link" href="#inicio">Voltar ao início</a>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ CENTRAL DE ACESSIBILIDADE ============ -->
+    <button
+      class="a11y-btn"
+      type="button"
+      aria-expanded="false"
+      aria-controls="a11y"
+      aria-keyshortcuts="Alt+Shift+A"
+    >
+      <svg class="ico" aria-hidden="true"><use href="#i-access" /></svg
+      ><span class="sr">Central de acessibilidade</span>
+    </button>
+
+    <aside
+      class="a11y"
+      id="a11y"
+      role="dialog"
+      aria-labelledby="a11y-t"
+      tabindex="-1"
+      hidden
+    >
+      <div class="a11y-head">
+        <h2 id="a11y-t">Acessibilidade</h2>
+        <button class="icon-btn" type="button" data-a11y-close>
+          <svg class="ico" aria-hidden="true"><use href="#i-close" /></svg
+          ><span class="sr">Fechar painel</span>
+        </button>
+      </div>
+
+      <div class="a11y-body">
+        <div class="opts">
+          <button
+            class="switch"
+            type="button"
+            role="switch"
+            aria-checked="false"
+            data-set="dark"
+          >
+            <span>Modo escuro</span><i aria-hidden="true"></i>
+          </button>
+          <button
+            class="switch"
+            type="button"
+            role="switch"
+            aria-checked="false"
+            data-set="reading"
+          >
+            <span
+              >Modo leitura<small
+                >Rolagem contínua e menos distrações</small
+              ></span
+            ><i aria-hidden="true"></i>
+          </button>
+          <button
+            class="switch"
+            type="button"
+            role="switch"
+            aria-checked="false"
+            data-set="contrast"
+          >
+            <span>Contraste reforçado</span><i aria-hidden="true"></i>
+          </button>
+          <button
+            class="switch"
+            type="button"
+            role="switch"
+            aria-checked="false"
+            data-set="reduce"
+          >
+            <span>Reduzir animações</span><i aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <div class="opts">
+          <div
+            class="stepper"
+            role="group"
+            aria-label="Tamanho da fonte"
+            data-step="font"
+          >
+            <span>Tamanho da fonte</span>
+            <button class="icon-btn" type="button" data-dir="-1">
+              <svg class="ico" aria-hidden="true"><use href="#i-minus" /></svg
+              ><span class="sr">Diminuir fonte</span>
+            </button>
+            <output aria-live="polite">100%</output>
+            <button class="icon-btn" type="button" data-dir="1">
+              <svg class="ico" aria-hidden="true"><use href="#i-plus" /></svg
+              ><span class="sr">Aumentar fonte</span>
+            </button>
+          </div>
+          <div
+            class="stepper"
+            role="group"
+            aria-label="Espaço entre linhas"
+            data-step="line"
+          >
+            <span>Espaço entre linhas</span>
+            <button class="icon-btn" type="button" data-dir="-1">
+              <svg class="ico" aria-hidden="true"><use href="#i-minus" /></svg
+              ><span class="sr">Diminuir espaço entre linhas</span>
+            </button>
+            <output aria-live="polite">Padrão</output>
+            <button class="icon-btn" type="button" data-dir="1">
+              <svg class="ico" aria-hidden="true"><use href="#i-plus" /></svg
+              ><span class="sr">Aumentar espaço entre linhas</span>
+            </button>
+          </div>
+          <div
+            class="stepper"
+            role="group"
+            aria-label="Espaço entre letras e palavras"
+            data-step="space"
+          >
+            <span>Espaço entre letras</span>
+            <button class="icon-btn" type="button" data-dir="-1">
+              <svg class="ico" aria-hidden="true"><use href="#i-minus" /></svg
+              ><span class="sr">Diminuir espaço entre letras</span>
+            </button>
+            <output aria-live="polite">Padrão</output>
+            <button class="icon-btn" type="button" data-dir="1">
+              <svg class="ico" aria-hidden="true"><use href="#i-plus" /></svg
+              ><span class="sr">Aumentar espaço entre letras</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="narr" role="group" aria-labelledby="narr-t">
+          <h3 id="narr-t">Ouvir este capítulo</h3>
+          <div class="narr-btns">
+            <button class="btn btn-sm" type="button" data-narr="play">
+              <svg class="ico" aria-hidden="true"><use href="#i-play" /></svg
+              >Iniciar
+            </button>
+            <button
+              class="btn btn-sm btn-ghost"
+              type="button"
+              data-narr="pause"
+              hidden
+            >
+              <svg class="ico" aria-hidden="true"><use href="#i-pause" /></svg
+              >Pausar
+            </button>
+            <button class="btn btn-sm" type="button" data-narr="resume" hidden>
+              <svg class="ico" aria-hidden="true"><use href="#i-play" /></svg
+              >Continuar
+            </button>
+            <button
+              class="btn btn-sm btn-ghost"
+              type="button"
+              data-narr="stop"
+              hidden
+            >
+              <svg class="ico" aria-hidden="true"><use href="#i-stop" /></svg
+              >Parar
+            </button>
+          </div>
+          <div class="narr-rate">
+            <label for="rate">Velocidade</label
+            ><output for="rate" data-rate-out>1×</output>
+          </div>
+          <input
+            type="range"
+            id="rate"
+            min="0.5"
+            max="2"
+            step="0.25"
+            value="1"
+          />
+          <p class="narr-status" data-narr-status role="status"></p>
+        </div>
+
+        <button class="link reset" type="button" data-a11y-reset>
+          Restaurar configurações
+        </button>
+        <p class="hint">Atalho: Alt + Shift + A. Esc fecha.</p>
+      </div>
+    </aside>
+  </body>
+</html>
